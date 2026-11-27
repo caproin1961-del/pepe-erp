@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Entornos virtuales
+.env
+.venv/
+venv/
+env/
+
+# Bases de datos locales (NO subir)
+*.db
+*.sqlite
+*.sqlite3
+mibase.db
+quiosco.db
+quiosco_prueba.db
+
+# Backups
+*.bak
+*.backup
+*.old
+respaldos/
+backups/
+
+# Logs
+*.log
+logs/
+
+# PyInstaller
+build/
+dist/
+*.manifest
+*.spec
+
+# Configuración local con datos sensibles
+impresion_config.json
+sepa_estado.json
+*.json
+
+# Archivos grandes / datos externos
+productos.csv
+productos_respaldo.csv
+productos_csv.txt
+*.zip
+*.xlsx
+*.xlsm
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
